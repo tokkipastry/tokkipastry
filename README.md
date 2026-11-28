@@ -21,6 +21,8 @@ A small applet that lets you poke contacts like a pager.
     - I have a number, *diagnosed*.
 - You can engage in politics without talking about it all the time. (See previous two opinions).
 - Heathcare is important.
-- Obsidian is good, especially having DID ([Thanks](https://www.youtube.com/@NoBoilerplate/videos)).
+- Obsidian is good, especially having DID ([Thanks](https://www.youtube.com/@NoBoilerplate)).
 - MacOS is good, Linux is boring, Windows isn't a choice.
+    - by the way, init freedom includes the freedom to use systemd.
 - Unix is interesting. FreeBSD is my system of choice... I legitamately have a computer running [Omnitribblix](https://www.tribblix.org).
+- EU > US.
