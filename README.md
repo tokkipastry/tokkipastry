@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi 
 
-<!--
-**tokkipastry/tokkipastry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Juno.
 
-Here are some ideas to get you started:
+1 of 3, though you'll never know.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Dizzy.
+
+## Projects
+
+### Pipsqwyk (pipsqueak)
+
+A small applet that lets you poke contacts like a pager.
+
+## Opinions
+- No AI.
+- You can be prideful without making your sexuality or gender your entire personality.
+    - I am intersex & under hormone therapy but you'll rarely see me display it elsewhere.
+    - Some people want a normal life.
+- ^ Same with any dissability/disorder/conditions you have.
+    - I have a number, *diagnosed*.
+- Heathcare is important.
+- Obsidian is good, especially having DID ([Thanks](https://www.youtube.com/@NoBoilerplate/videos)).
+- MacOS is good, Linux is boring, Windows isn't a choice.
+- Unix is interesting. FreeBSD is my system of choice... I legitamately have a computer running [Omnitribblix](https://www.tribblix.org).
