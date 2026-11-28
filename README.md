@@ -19,6 +19,7 @@ A small applet that lets you poke contacts like a pager.
     - Some people want a normal life.
 - ^ Same with any dissability/disorder/conditions you have.
     - I have a number, *diagnosed*.
+- You can engage in politics without talking about it all the time. (See previous two opinions).
 - Heathcare is important.
 - Obsidian is good, especially having DID ([Thanks](https://www.youtube.com/@NoBoilerplate/videos)).
 - MacOS is good, Linux is boring, Windows isn't a choice.
