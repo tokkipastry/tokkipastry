@@ -1,4 +1,4 @@
-## Hi 
+## Hi Friend!
 
 I'm Juno.
 
